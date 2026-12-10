@@ -22,8 +22,8 @@
 - The Sun is in Sagittarius (19°). The Moon is in Capricorn all day (14° at noon), a young waxing crescent, about 5% lit and growing.
 - Mercury is in Sagittarius (8°) and Venus is in Scorpio (5°).
 - Mars is in early Virgo (5°), and Jupiter is at the end of Leo (27°).
-- Saturn is in Aries (8°, retrograde), Neptune in Aries (2°, retrograde), Uranus in Gemini (3°, retrograde), and Pluto in Aquarius (4°).
-- Timing: the Moon makes no major aspects today; it stays in Capricorn until it enters Aquarius on Saturday at 20:06. Mercury is exactly trine Saturn today, Venus is almost exactly sextile Mars, and Venus is almost exactly square Pluto.
+- Saturn stations direct in Aries (8°) at 03:31, Neptune in Aries (2°, retrograde), Uranus in Gemini (3°, retrograde), and Pluto in Aquarius (4°).
+- Timing: the Moon makes no major aspects today; it stays in Capricorn until it enters Aquarius on Saturday at 20:06. Mercury trines Saturn exactly at 17:25, while Venus is within 1° of a sextile to Mars and near a square to Pluto.
 
 > There are no personal predictions here without a birth chart. This is the general atmosphere for each sign, using houses counted from the sign itself (whole-sign houses).
 
