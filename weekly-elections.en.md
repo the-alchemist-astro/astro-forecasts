@@ -1,157 +1,123 @@
-# Weekly Electional Picks (English)
+# Weekly electional picks: 11/12/2026 to 17/12/2026
 
-**Week:** 2026-11-27 to 2026-12-03 (Friday to Thursday). Arabic version: weekly-elections.md
+## What this is
+This is a weekly electional astrology file. Electional astrology means choosing a time that suits what you want to start. It mixes Western astrology (tropical signs and planet-planet aspects) with Vedic astrology (sidereal nakshatras on the Lahiri ayanamsha). The Moon's nakshatra is always sidereal, even when the paragraph does not say so.
 
-> Electional picks give favorable times as possibilities, not guarantees. To judge any event you need to understand its nature and what it is about, and know the current dashas and transits. The person's will and decisions matter too, it is not all astrology. For a precise analysis, a full reading with a qualified astrologer is better. No reading is promised to anyone.
+## A quick note before you plan
+- These windows are possibilities, not certainties. Your free will comes first.
+- Nothing here is a personal reading for you, and it does not replace a full reading of your own chart by an expert.
+- We calculate general times. The timing that suits you personally is calculated from your own chart (navamsa, karakas and dashas).
+- All times are in UTC. The readable times next to them are Dubai time (UTC+4). Day headings are Dubai days.
+- The planets (except the Sun and Moon) stay almost still during the week, so their positions are listed once as a snapshot from `2026-12-12T00:00Z` UTC (Saturday 12/12 04:00 Dubai).
 
-## How to read the times (for the bot)
-- All times are ISO 8601 in UTC (the Z suffix). Dubai time (UTC+4) is next to them for quick reading only. The bot should convert UTC times to each person's timezone.
-- Day headings are Dubai days (00:00 to 24:00 Dubai). A time followed by "(28/11)" falls on another day.
-- Computed geocentrically with Swiss Ephemeris. Nakshatras are sidereal (Lahiri). Signs and aspects between planets are tropical (Western). Moon timings can shift by one to two hours depending on the person's location, so times are guidance, not tied to one city.
-- "Strong window" for an aspect = the period when it is within 1 degree of exact. This is my own choice, not a fixed rule.
-- Nakshatra strength follows the standard classical muhurta classification. Fixed (Dhruva): Rohini, Uttara Phalguni, Uttara Ashadha, Uttara Bhadrapada = foundations, contracts, long-term starts. Movable (Chara): Punarvasu, Swati, Shravana, Dhanishta, Shatabhisha = travel, movement, trade. Soft (Mridu): Mrigashira, Chitra, Anuradha, Revati = art, love, friendship. Light (Kshipra): Ashwini, Pushya, Hasta = quick starts, learning, healing, trade. Sharp (Tikshna): Ardra, Ashlesha, Jyeshtha, Mula = not for auspicious starts. Fierce (Ugra): Bharani, Magha, Purva Phalguni, Purva Ashadha, Purva Bhadrapada = avoid gentle starts, suited to confrontation and authority. Mixed: Krittika, Vishakha.
+## This week's headline
+The week begins inside a long Void of Course Moon that started Thursday night and continues until Saturday afternoon (`2026-12-10T19:12Z` to `2026-12-12T16:05Z` UTC, that is Thursday 10/12 23:12 Dubai to Saturday 12/12 20:05). So Friday is for finishing, reviewing and maintenance, not launching. The atmosphere changes once the Moon enters Aquarius on Saturday evening, with Venus sextile Mars exact that morning. The week then picks up, day by day, up to the First Quarter Moon on Thursday 17/12, with a productive Moon moving from Aquarius to Pisces and then Aries. Saturn turned direct just before the week (10/12), Neptune turns direct on 12/12, and Jupiter turns retrograde on 13/12: this is a week of "what started moving lately is now settling into place". The best window of the week is Sunday 13/12, and you will find it below under "Top pick".
 
-## Main events this week
-- Moon (Western): Cancer until `2026-11-28T11:21Z` UTC (Dubai 28/11 15:21, then Leo), Leo until `2026-11-30T14:13Z` UTC (Dubai 30/11 18:13), Virgo until `2026-12-02T20:04Z` UTC (Dubai 3/12 00:04), then Libra.
-- Moon (sidereal nakshatra): Ardra, then Punarvasu (`2026-11-27T09:39Z` UTC), Pushya (`2026-11-28T07:20Z`), Ashlesha (`2026-11-29T05:30Z`), Magha (`2026-11-30T04:13Z`), Purva Phalguni (`2026-12-01T03:31Z`), Uttara Phalguni (`2026-12-02T03:25Z`), Hasta (`2026-12-03T03:54Z`).
-- Last Quarter Moon at `2026-12-01T06:09Z` UTC (Dubai 1/12 10:09): a time to review and finish, not to start.
-- Sun trine Saturn exact `2026-11-30T06:06Z` UTC (Dubai 30/11 10:06): good for structuring long-term plans.
-- Venus sextile Jupiter exact `2026-11-28T12:05Z` UTC (Dubai 28/11 16:05): improves relationships, money matters and enjoyment.
-- Just after the week: Mercury square Jupiter exact `2026-12-04T07:03Z` UTC (Dubai 4/12 11:03), felt from `2026-12-03T14:03Z` UTC. Mars square Uranus exact `2026-12-04T19:28Z` UTC (Dubai 4/12 23:28), felt from `2026-12-02T06:28Z` UTC (Dubai 2/12 10:28).
+## Planets this week (snapshot `2026-12-12T00:00Z` UTC)
+- Sun: Sagittarius, about 19.8 degrees.
+- Mercury: Sagittarius, about 4.0 degrees.
+- Venus: Sagittarius, about 1.9 degrees.
+- Mars: Virgo, about 24.8 degrees (very slow, it stations retrograde in mid-January 2027).
+- Jupiter: Leo, about 27.4 degrees (stations retrograde on `2026-12-13T13:30Z` UTC, that is Sunday 13/12 17:30 Dubai, and stays retrograde until 25/3/2027).
+- Saturn: Aries, about 7.5 degrees (turned direct on 10/12 just before this week, after a retrograde that started 10/7/2026).
+- Uranus: Gemini, about 6.0 degrees (retrograde).
+- Neptune: Aries, about 1.5 degrees (turns direct on 12/12, after a retrograde that started 7/7/2025).
+- Pluto: Aquarius, about 2.4 degrees.
 
-## Day by day
+## Key events this week
+- Saturn direct: 10/12 (just before the week begins) in Aries.
+- Neptune direct: 12/12 in Aries.
+- Jupiter retrograde station: `2026-12-13T13:30Z` UTC (13/12 17:30 Dubai) in Leo, until 25/3/2027.
+- Venus sextile Mars: exact `2026-12-12T09:14Z` UTC (12/12 13:14 Dubai). The strong window (within 1 degree) runs from `2026-12-10T05:30Z` to `2026-12-14T08:10Z` UTC (10/12 09:30 to 14/12 12:10 Dubai). Good for relationships, art and warming up social life.
+- Mercury trine Saturn: exact `2026-12-11T13:25Z` UTC (11/12 17:25 Dubai). Good for reviewing, editing, organizing and planning.
+- First Quarter Moon: `2026-12-17T05:42Z` UTC (17/12 09:42 Dubai) in Pisces. A point of action and progress.
+- Sun trine Jupiter: exact `2026-12-18T21:21Z` UTC (19/12 01:21 Dubai, just after the week), its strongest window opens Thursday night `2026-12-17T22:10Z` UTC.
+- The Moon crosses from Capricorn to Aquarius on `2026-12-12T16:05Z` UTC (12/12 20:05 Dubai), to Pisces on `2026-12-15T04:35Z` UTC (15/12 08:35 Dubai), and to Aries on `2026-12-17T14:34Z` UTC (17/12 18:34 Dubai).
 
-### Friday 27/11/2026
+## Day by day (Dubai days)
+- Nanda tithis suit fun, games and weddings. Bhadra tithis suit bookkeeping and quiet steps. Jaya tithis suit action and overcoming obstacles. Rikta tithis (the fourth and ninth of the fortnight) are weak and do not suit new beginnings. Purna tithis suit everything, from planting to weddings.
+- Nakshatras come in flavors: fixed nakshatras (Uttara Ashadha and Uttara Bhadrapada) suit long-term commitments, movable ones (Shravana, Dhanishta, Shatabhisha) suit travel, study and trade, and fierce or sharp ones (Purva Ashadha and Purva Bhadrapada) suit confrontation and clearing out, not gentle beginnings.
 
-**Overview:** Moon in Cancer (Western). Krishna Tritiya then Chaturthi (Rikta, better not to start anything important). An average day, best hours in the afternoon.
+### Thursday 10/12 (10/12/2026)
+- The week officially begins at `2026-12-10T20:00Z` UTC (midnight 11/12 in Dubai), but the astrological Thursday evening still carries the long Void of Course Moon that started at `2026-12-10T19:12Z` UTC (23:12 Dubai) with the Moon's square to Saturn, and it lasts until Saturday 12/12 at `2026-12-12T16:05Z` UTC (20:05 Dubai).
+- Moon trine Mars: exact `2026-12-10T13:17Z` UTC (17:17 Dubai), the strong window (within 1 degree) runs from 09:52 to 16:41 Dubai. Good for decisive movement and finishing practical chores.
+- Summary: an evening to close out old business and tidy up, not to launch.
 
-**By nakshatra:**
-- Ardra (sharp): `2026-11-26T20:00Z` to `2026-11-27T09:39Z` UTC (Dubai 00:00 to 13:39). Suits finishing loose ends, cleaning, checks and maintenance, facing a problem frankly, emotional release. Not for auspicious starts, contracts or first-time travel.
-- Punarvasu (movable, ruled by Jupiter): `2026-11-27T09:39Z` to `2026-11-28T07:20Z` UTC (Dubai 13:39 to 11:20 (28/11)). Suits return and renewal, study, travel and moving, agreements after a dispute, quiet new projects.
+### Friday 11/12 (11/12/2026)
+- The Moon is void of course all day. This is a day for maintenance, review, cleaning and completing open work, not for signing or launching.
+- Moon square Saturn: exact `2026-12-10T19:12Z` UTC (Thursday night 23:12 Dubai). Patience and realism help if plans drag.
+- Mercury trine Saturn: exact `2026-12-11T13:25Z` UTC (17:25 Dubai), the strong window (within 1 degree) runs from 01:21 Dubai 10/12 to 09:21 Dubai 13/12. Use it for editing, organizing and planning even with the void Moon, since it is a slow aspect that does not depend on the Moon.
+- Nakshatra: Purva Ashadha until `2026-12-11T21:34Z` UTC (Saturday 01:34 Dubai), then Uttara Ashadha. Purva Ashadha is fierce and suits confrontation and clearing, not gentle starts. Uttara Ashadha is fixed and suits long-term commitments and foundations, but wait for the void to end on Saturday.
+- Tithi: the Shukla Chaturthi (Rikta, weak) runs from `2026-12-11T05:53Z` to `2026-12-12T08:36Z` UTC (09:53 Dubai 11/12 to 12:36 Dubai 12/12). Another reason not to start on Friday.
+- Summary: a slow day on purpose. Clean, organize and review, and leave the launch for Saturday evening.
 
-**By planetary aspects:**
-- Moon square Saturn (caution, delay, emotional coolness): exact `2026-11-26T23:48Z` UTC (Dubai 03:48). Strong window (within 1 degree) `2026-11-26T22:08Z` to `2026-11-27T01:28Z` UTC (Dubai 02:08 to 05:28). Not a time for important decisions (pre-dawn hours).
-- Moon trine Mercury (good for paperwork, messages, conversations, study, small trade, short trips): exact `2026-11-27T14:31Z` UTC (Dubai 18:31). Strong window (within 1 degree) `2026-11-27T12:41Z` to `2026-11-27T16:21Z` UTC (Dubai 16:41 to 20:21). Best time of the day for these, and it coincides with Punarvasu.
+### Saturday 12/12 (12/12/2026)
+- Venus sextile Mars: exact `2026-12-12T09:14Z` UTC (13:14 Dubai). A warm, cooperative aspect for relationships, art and affection.
+- The Void of Course ends and the Moon enters Aquarius at `2026-12-12T16:05Z` UTC (20:05 Dubai). The green light comes on for the evening.
+- Moon sextile Neptune: exact `2026-12-12T15:25Z` UTC (19:25 Dubai). Soft intuition and calm connection.
+- Moon trine Uranus: exact `2026-12-12T16:43Z` UTC (20:43 Dubai), the strong window (within 1 degree) runs from 18:05 to 23:21 Dubai. Good for new ideas and out-of-the-box experiments.
+- Moon conjunct Pluto: exact `2026-12-12T19:04Z` UTC (23:04 Dubai), the strong window runs from 21:07 Dubai 12/12 to 01:00 Dubai 13/12. Depth, but be careful with intensity.
+- Neptune turns direct today in Aries.
+- Nakshatra: Uttara Ashadha (fixed), excellent for commitments, foundations and contracts.
+- Summary: a slow day that turns into a productive evening from 20:05 Dubai. Social plans, dates, agreements and signatures suit the evening and night.
 
-### Saturday 28/11/2026
+### Sunday 13/12 (13/12/2026)
+- Nakshatra: Shravana from `2026-12-13T00:42Z` UTC (04:42 Dubai). A movable nakshatra that suits travel, study, trade, listening and media.
+- Moon sextile Saturn: exact `2026-12-13T08:13Z` UTC (12:13 Dubai), the strong window (within 1 degree) runs from 10:31 to 13:55 Dubai. Commitment, steadiness and quiet responsibility.
+- Moon sextile Mercury: exact `2026-12-13T14:36Z` UTC (18:36 Dubai), the strong window runs from 16:19 to 20:55 Dubai. Conversation, writing, study and signing papers.
+- Jupiter stations retrograde at `2026-12-13T13:30Z` UTC (17:30 Dubai). A review of faith, growth and expansion plans begins and lasts until 25/3/2027. Nothing to fear, it is a chance to reorganize what you have already built.
+- Summary: the best day of the week, with no Void of Course and a clean sequence of supportive aspects. See "Top pick" below.
 
-**Overview:** A slow start and a better finish. The morning has a void-of-course Moon, then the Moon enters Leo.
+### Monday 14/12 (14/12/2026)
+- Nakshatra: Dhanishta from `2026-12-14T03:42Z` UTC (07:42 Dubai). A movable nakshatra that suits movement, trade and group work, and is also linked to music.
+- Sun sextile Moon (waxing): exact `2026-12-14T11:35Z` UTC (15:35 Dubai), the strong window (within 1 degree) runs from 15:35 to 19:57 Dubai. Harmony between feeling and will; good for meetings and starting what you decided on Sunday.
+- Moon opposite Jupiter: exact `2026-12-14T22:20Z` UTC (02:20 Dubai 15/12). Guard against exaggeration, overspending and inflated promises.
+- A Void of Course Moon begins at `2026-12-14T22:39Z` UTC (02:39 Dubai 15/12) and lasts until `2026-12-15T04:35Z` UTC (08:35 Dubai 15/12).
+- Summary: a good, productive morning and afternoon. Wrap up important launches before 19:57 Dubai and keep the late night quiet.
 
-**By nakshatra:**
-- Punarvasu (continued from yesterday): `2026-11-27T09:39Z` to `2026-11-28T07:20Z` UTC (Dubai 13:39 (27/11) to 11:20)
-- Pushya (light, ruled by Saturn, one of the strongest nakshatras for starting things): `2026-11-28T07:20Z` to `2026-11-29T05:30Z` UTC (Dubai 11:20 to 09:30 (29/11)). Suits starting work or a project, learning, health and healing, worship and meditation, careful purchases and quiet investing. Some schools avoid it for weddings.
+### Tuesday 15/12 (15/12/2026)
+- The Moon enters Pisces at `2026-12-15T04:35Z` UTC (08:35 Dubai) and the void ends. The atmosphere turns softer and more sensitive.
+- Nakshatra: Shatabhisha from `2026-12-15T06:23Z` UTC (10:23 Dubai). A movable nakshatra that suits healing, research, technology and quiet solitude.
+- Moon square Uranus: exact `2026-12-15T11:45Z` UTC (15:45 Dubai), the strong window (within 1 degree) runs from 13:24 to 18:05 Dubai. Expect surprises and unstable emotions; keep your schedule flexible.
+- Moon opposite Mars: exact `2026-12-15T17:48Z` UTC (21:48 Dubai), the strong window runs from 19:49 to 23:46 Dubai. Avoid arguments, rushing and sharp words.
+- Summary: a day that suits research, treatment and focused work alone or in a small group, with extra calm in the evening around people.
 
-**Void-of-course Moon (avoid starting new things):**
-- From the Moon's last major aspect until it enters Leo: `2026-11-28T05:40Z` to `2026-11-28T11:21Z` UTC (Dubai 09:40 to 15:21). This overlaps part of Pushya, so it is better to wait until after `2026-11-28T11:21Z` UTC (Dubai 15:21).
+### Wednesday 16/12 (16/12/2026)
+- Moon trine Venus: exact `2026-12-16T02:35Z` UTC (06:35 Dubai), the strong window (within 1 degree) runs from 04:32 to 08:38 Dubai. A gentle, warm morning for connection.
+- Moon square Mercury: exact `2026-12-16T07:53Z` UTC (11:53 Dubai). Misunderstandings are possible, so double-check messages before sending.
+- Nakshatra: Purva Bhadrapada from `2026-12-16T08:32Z` UTC (12:32 Dubai). A fierce nakshatra that suits clearing out and confronting the old, not gentle starts.
+- Moon conjunct Neptune: exact `2026-12-16T10:57Z` UTC (14:57 Dubai), and a Void of Course Moon begins with it, lasting until `2026-12-17T14:34Z` UTC (18:34 Dubai 17/12).
+- Summary: a morning for tidying, art and human connection. From 14:57 Dubai the day moves into a long void that runs into Thursday, so keep the afternoon for routine and wrap-up.
 
-**By planetary aspects:**
-- Moon square Venus (tension in relationships and spending, avoid emotional purchases): exact `2026-11-28T05:40Z` UTC (Dubai 09:40). Strong window (within 1 degree) `2026-11-28T03:55Z` to `2026-11-28T07:25Z` UTC (Dubai 07:55 to 11:25).
-- Venus sextile Jupiter (good for relationships, deals, beauty, gifts, small money matters, giving): exact `2026-11-28T12:05Z` UTC (Dubai 16:05). Effect stays within 1 degree from `2026-11-26T01:05Z` to `2026-11-30T15:05Z` UTC. One of the best aspects of the week. Best used after the Moon leaves the void, from `2026-11-28T11:21Z` UTC (Dubai 15:21).
-- Moon trine Neptune (inspiration, art, meditation, intuition. Not for contracts or numbers): exact `2026-11-28T14:06Z` UTC (Dubai 18:06). Strong window (within 1 degree) `2026-11-28T12:26Z` to `2026-11-28T15:46Z` UTC (Dubai 16:26 to 19:46).
-- Moon opposite Pluto (strong feelings, push and pull): exact `2026-11-28T17:09Z` UTC (Dubai 21:09). Strong window (within 1 degree) `2026-11-28T15:29Z` to `2026-11-28T18:49Z` UTC (Dubai 19:29 to 22:49).
-- Moon sextile Uranus (new ideas, contact with different kinds of people): exact `2026-11-28T17:14Z` UTC (Dubai 21:14). Strong window (within 1 degree) `2026-11-28T15:34Z` to `2026-11-28T18:54Z` UTC (Dubai 19:34 to 22:54).
+### Thursday 17/12 (17/12/2026)
+- First Quarter Moon: exact `2026-12-17T05:42Z` UTC (09:42 Dubai) in Pisces. A point of action and a push for what you started this week, but the Moon is still void, so act on old plans rather than brand-new ones.
+- Nakshatra: Uttara Bhadrapada from `2026-12-17T10:00Z` UTC (14:00 Dubai). A fixed nakshatra that suits long-term commitments, patience and spiritual matters, but wait for the void to end.
+- The void ends and the Moon enters Aries at `2026-12-17T14:34Z` UTC (18:34 Dubai). The evening turns fiery and ready for movement.
+- Moon sextile Uranus: exact `2026-12-17T17:19Z` UTC (21:19 Dubai), the strong window (within 1 degree) runs from 20:09 to 22:31 Dubai.
+- Moon sextile Pluto: exact `2026-12-17T19:33Z` UTC (23:33 Dubai).
+- Sun trine Jupiter: exact `2026-12-18T21:21Z` UTC (19/12 01:21 Dubai, after the week), and its strongest window opens `2026-12-17T22:10Z` UTC (Thursday 02:10 Dubai). Gratitude, expansion and confident decisions.
+- Summary: a two-part Thursday. The day is for working on existing plans, and the evening from 18:34 Dubai is for launching, courage and movement.
 
-**Summary:** Best for starting things from `2026-11-28T11:21Z` UTC (Dubai 15:21) through the next morning: Pushya plus Venus sextile Jupiter.
+## Top pick this week
+- **From `2026-12-13T07:16Z` to `2026-12-13T16:55Z` UTC (Dubai 11:16 to 20:55 on Sunday 13/12)**: Shravana nakshatra (movable, ruled by the Moon) with Moon sextile Saturn (exact `2026-12-13T08:13Z` UTC, 12:13 Dubai) and Moon sextile Mercury (exact `2026-12-13T14:36Z` UTC, 18:36 Dubai). A clean day with no Void of Course. Good for deliberate beginnings, small contracts and paperwork, study, trade, travel and calm commitments.
+- Alternatives: from `2026-12-12T16:05Z` UTC (20:05 Dubai Saturday 12/12) into the evening and night, once the void ends and the Moon enters Aquarius under fixed Uttara Ashadha, good for foundations and long commitments, with Venus sextile Mars supporting relationships. And from `2026-12-14T11:35Z` to `2026-12-14T15:57Z` UTC (15:35 to 19:57 Dubai Monday 14/12), Sun sextile Moon under Dhanishta, good for meetings, visibility and trade. Thursday 17/12 after 18:34 Dubai suits bold starts.
 
-### Sunday 29/11/2026
+## Times best avoided (Void of Course Moon)
+- From `2026-12-10T19:12Z` to `2026-12-12T16:05Z` UTC (Dubai Thursday 23:12 to Saturday 20:05): a long void covering Friday and most of Saturday daytime.
+- From `2026-12-14T22:39Z` to `2026-12-15T04:35Z` UTC (Dubai 02:39 to 08:35 on 15/12)
+- From `2026-12-16T10:57Z` to `2026-12-17T14:34Z` UTC (Dubai 14:57 on 16/12 to 18:34 on 17/12)
+- Rikta tithis (fourth and ninth Shukla): from `2026-12-11T05:53Z` to `2026-12-12T08:36Z`, and from `2026-12-16T17:16Z` to `2026-12-17T17:56Z` UTC.
+- Moon opposite Mars at `2026-12-15T17:48Z` UTC (21:48 Dubai 15/12): avoid conflict and impulsiveness.
 
-**Overview:** Moon in Leo (Western). Early morning is suitable, after 09:30 Dubai the nakshatra turns sharp. Krishna Shashthi (Nanda).
-
-**By nakshatra:**
-- Pushya: `2026-11-28T07:20Z` to `2026-11-29T05:30Z` UTC (Dubai 11:20 (28/11) to 09:30). A good chance for a calm, serious start before the nakshatra ends.
-- Ashlesha (sharp, ruled by Mercury): `2026-11-29T05:30Z` to `2026-11-30T04:13Z` UTC (Dubai 09:30 to 08:13 (30/11)). Suits strategic planning, careful negotiation, healing and detox, sensitive or confidential matters. Not for auspicious starts, weddings, travel or blind trust.
-
-**By planetary aspects:**
-- Sun trine Moon (vitality, clarity, visibility, meeting authority figures): exact `2026-11-28T22:28Z` UTC (Dubai 02:28). Strong window (within 1 degree) `2026-11-28T20:38Z` to `2026-11-29T00:18Z` UTC (Dubai 00:38 to 04:18). Night time.
-- Moon trine Saturn (stability, commitment, long-term decisions, order, discipline): exact `2026-11-29T00:44Z` UTC (Dubai 04:44). Strong window (within 1 degree) `2026-11-28T22:59Z` to `2026-11-29T02:29Z` UTC (Dubai 02:59 to 06:29). Before dawn, and it coincides with Pushya, which Saturn rules. Good for intention and planning, not night-time execution.
-
-**Summary:** The morning up to `2026-11-29T05:30Z` UTC (Dubai 09:30) is suitable. After that, postpone new starts.
-
-### Monday 30/11/2026
-
-**Overview:** The key day of the week for long-term planning (Sun trine Saturn). The nakshatra changes to Magha. Midday is suitable, after 14:10 Dubai the Moon is void of course.
-
-**By nakshatra:**
-- Ashlesha: `2026-11-29T05:30Z` to `2026-11-30T04:13Z` UTC (Dubai 09:30 (29/11) to 08:13). Be careful with starts.
-- Magha (fierce, ruled by Ketu, Leo): `2026-11-30T04:13Z` to `2026-12-01T03:31Z` UTC (Dubai 08:13 to 07:31 (1/12)). Suits showing leadership and authority, official matters and asking superiors, honoring elders and roots, celebrating achievements. Not for weddings, a new home or gentle friendly matters.
-
-**By planetary aspects:**
-- Moon square Mercury (possible misunderstandings in messages): exact `2026-11-29T21:44Z` UTC (Dubai 01:44). Strong window (within 1 degree) `2026-11-29T19:49Z` to `2026-11-29T23:39Z` UTC (Dubai 23:49 (29/11) to 03:39). Pre-dawn.
-- Sun trine Saturn (long-term planning, commitment, discipline, study, organized work, setting priorities and deadlines): exact `2026-11-30T06:06Z` UTC (Dubai 10:06). Effect stays within 1 degree from `2026-11-29T06:06Z` to `2026-12-01T06:06Z` UTC. One of the strongest aspects of the week.
-- Moon conjunct Jupiter (optimism, support, opportunities, meeting seniors or teachers, asking for help): exact `2026-11-30T08:35Z` UTC (Dubai 12:35). Strong window (within 1 degree) `2026-11-30T06:50Z` to `2026-11-30T10:20Z` UTC (Dubai 10:50 to 14:20). Best time of the day, with Magha for authority and recognition matters.
-- Moon sextile Venus (warmth, agreement, relationships, beauty, small money matters): exact `2026-11-30T10:10Z` UTC (Dubai 14:10). Strong window (within 1 degree) `2026-11-30T08:20Z` to `2026-11-30T12:00Z` UTC (Dubai 12:20 to 16:00). Last aspect before the Moon leaves Leo.
-- Void-of-course Moon: `2026-11-30T10:10Z` to `2026-11-30T14:13Z` UTC (Dubai 14:10 to 18:13). Avoid important starts.
-- Moon conjunct Mars (energy and drive, but rashness and irritability): exact `2026-11-30T17:25Z` UTC (Dubai 21:25). Strong window (within 1 degree) `2026-11-30T15:35Z` to `2026-11-30T19:15Z` UTC (Dubai 19:35 to 23:15). In Virgo: good for organized physical work and sport, not for heated arguments.
-
-**Summary:** Best window `2026-11-30T06:50Z` to `2026-11-30T10:10Z` UTC (Dubai 10:50 to 14:10) for asking for support, planning and official matters. After `2026-11-30T10:10Z` UTC avoid starting new things.
-
-### Tuesday 1/12/2026
-
-**Overview:** Last Quarter Moon: a day for review, finishing and clearing up, not for starting. Krishna Ashtami (Jaya), then Navami (Rikta) late in the day.
-
-**By nakshatra:**
-- Magha: `2026-11-30T04:13Z` to `2026-12-01T03:31Z` UTC (Dubai 08:13 (30/11) to 07:31). See above.
-- Purva Phalguni (fierce, ruled by Venus): `2026-12-01T03:31Z` to `2026-12-02T03:25Z` UTC (Dubai 07:31 to 07:25 (2/12)). Suits pleasure, art, music, beauty, social events, entertainment, love. Not for serious long commitments or contracts.
-
-**By planetary aspects:**
-- Moon square Uranus (sudden change, anxiety, avoid impulsive decisions): exact `2026-11-30T20:17Z` UTC (Dubai 00:17). Strong window (within 1 degree) `2026-11-30T18:32Z` to `2026-11-30T22:07Z` UTC (Dubai 22:32 (30/11) to 02:07). Pre-dawn.
-- Sun square Moon, Last Quarter (review, evaluation, closing a phase, clearing the schedule): exact `2026-12-01T06:09Z` UTC (Dubai 10:09). Strong window (within 1 degree) `2026-12-01T04:09Z` to `2026-12-01T08:09Z` UTC (Dubai 08:09 to 12:09). Good for taking stock of the week and closing old business, not for launching.
-- Krishna Navami (Rikta): `2026-12-01T17:44Z` to `2026-12-02T17:23Z` UTC (Dubai 21:44 to 2/12 21:23). Not suitable for starts.
-
-**Summary:** A day for review, finishing and light entertainment after `2026-12-01T03:31Z` UTC (Dubai 07:31). Not for starting.
-
-### Wednesday 2/12/2026
-
-**Overview:** The best fixed nakshatra of the week (Uttara Phalguni), but only for a short time before the Moon goes void of course in the afternoon. Krishna Navami (Rikta) until the evening.
-
-**By nakshatra:**
-- Purva Phalguni: `2026-12-01T03:31Z` to `2026-12-02T03:25Z` UTC (Dubai 07:31 (1/12) to 07:25)
-- Uttara Phalguni (fixed, ruled by the Sun): `2026-12-02T03:25Z` to `2026-12-03T03:54Z` UTC (Dubai 07:25 to 07:54 (3/12)). Suits long-term commitments, marriage and engagement, contracts, signing papers, starting a job or the foundations of a project, building lasting partnerships and friendships.
-
-**By planetary aspects:**
-- Moon sextile Mercury (signing, papers, messages, study, negotiation): exact `2026-12-02T09:11Z` UTC (Dubai 13:11). Strong window (within 1 degree) `2026-12-02T07:06Z` to `2026-12-02T11:16Z` UTC (Dubai 11:06 to 15:16). Coincides with Uttara Phalguni, but it is the last aspect before the void, so finish things before `2026-12-02T09:11Z` UTC (Dubai 13:11).
-- Void-of-course Moon: `2026-12-02T09:11Z` to `2026-12-02T20:04Z` UTC (Dubai 13:11 to 3/12 00:04). Avoid starting anything new.
-- Background warning: Mars square Uranus starts to be felt from `2026-12-02T06:28Z` UTC (Dubai 10:28): impulsiveness, accidents, sudden quarrels. Take care when driving or using tools.
-
-**Summary:** Best window for long-term commitments `2026-12-02T03:25Z` to `2026-12-02T09:11Z` UTC (Dubai 07:25 to 13:11). After the Moon goes void, wait until the next day.
-
-### Thursday 3/12/2026
-
-**Overview:** Moon in Libra from just after midnight (Western). A calm morning suits Hasta. In the afternoon Saturn opposes the Moon. The evening calls for care before Mercury square Jupiter.
-
-**By nakshatra:**
-- Uttara Phalguni: `2026-12-02T03:25Z` to `2026-12-03T03:54Z` UTC (Dubai 07:25 (2/12) to 07:54). See above.
-- Hasta (light, ruled by the Moon): `2026-12-03T03:54Z` to `2026-12-04T04:54Z` UTC (Dubai 07:54 to 08:54 (4/12)). Suits handwork and crafts, study and writing, trade and sales, finishing small tasks quickly, consulting, and direct practical starts.
-
-**By planetary aspects:**
-- Moon opposite Neptune (haziness, scattered focus): exact `2026-12-02T23:06Z` UTC (Dubai 03:06). Strong window (within 1 degree) `2026-12-02T21:11Z` to `2026-12-03T01:01Z` UTC (Dubai 01:11 to 05:01). Pre-dawn.
-- Moon trine Uranus (flexibility, new ideas): exact `2026-12-03T02:18Z` UTC (Dubai 06:18). Strong window (within 1 degree) `2026-12-03T00:23Z` to `2026-12-03T04:13Z` UTC (Dubai 04:23 to 08:13).
-- Moon trine Pluto (deep focus, hard decisions): exact `2026-12-03T02:43Z` UTC (Dubai 06:43). Strong window (within 1 degree) `2026-12-03T00:48Z` to `2026-12-03T04:38Z` UTC (Dubai 04:48 to 08:38). Morning.
-- Moon opposite Saturn (delay, obstacles, possible refusal, coolness): exact `2026-12-03T10:52Z` UTC (Dubai 14:52). Strong window (within 1 degree) `2026-12-03T08:57Z` to `2026-12-03T12:47Z` UTC (Dubai 12:57 to 16:47). Avoid asking for help or hard persuasion in these hours.
-- Sun sextile Moon (light and comfortable, social meetings): exact `2026-12-03T17:34Z` UTC (Dubai 21:34). Strong window (within 1 degree) `2026-12-03T15:29Z` to `2026-12-03T19:39Z` UTC (Dubai 19:29 to 23:39). Evening.
-- Background warning: Mercury square Jupiter is felt from `2026-12-03T14:03Z` UTC (Dubai 18:03). Exaggerated promises and inaccurate numbers, double-check before any signature.
-
-**Summary:** Best window `2026-12-03T04:38Z` to `2026-12-03T08:57Z` UTC (Dubai 08:38 to 12:57) for practical and written tasks. Slower after that.
-
-## Top pick of the week
-- **`2026-11-28T11:21Z` to `2026-11-29T05:30Z` UTC (Dubai 15:21 Saturday 28/11 to 09:30 Sunday 29/11)**: the Moon is already in Pushya from `2026-11-28T07:20Z` UTC, and from `2026-11-28T11:21Z` UTC it leaves the void and enters Leo. Venus sextile Jupiter is exact at `2026-11-28T12:05Z` UTC (Dubai 16:05). Suits starting work or a project, learning, health and healing, worship, careful purchases. Not for weddings.
-- Alternatives: `2026-11-30T06:50Z` to `2026-11-30T10:10Z` UTC (Dubai 10:50 to 14:10 Monday 30/11) for asking for support and long-term planning. `2026-12-02T03:25Z` to `2026-12-02T09:11Z` UTC (Dubai 07:25 to 13:11 Wednesday 2/12) for long commitments, contracts and papers.
-
-## Times to avoid (void-of-course Moon)
-- `2026-11-28T05:40Z` to `2026-11-28T11:21Z` UTC (Dubai 09:40 to 15:21)
-- `2026-11-30T10:10Z` to `2026-11-30T14:13Z` UTC (Dubai 14:10 to 18:13)
-- `2026-12-02T09:11Z` to `2026-12-02T20:04Z` UTC (Dubai 13:11 to 00:04 (3/12))
-- Rikta tithis (Krishna 4th and 9th): `2026-11-27T04:19Z` to `2026-11-28T01:10Z`, and `2026-12-01T17:44Z` to `2026-12-02T17:23Z` UTC.
-
-## Sources and ideas from this week's research
-- Orbitastral (weekly 30/11 to 6/12): confirmed Sun trine Saturn, Mercury square Jupiter on 4/12, Mars square Uranus, Last Quarter on 1/12. https://orbitastral.com/en/weekly-horoscope/2026-11-30/
-- Spirit Daughter (22 to 29/11): compared its Moon trine Mercury, Moon square Venus and Moon square Saturn times for 27/11 with my calculation, they match. https://spiritdaughter.com/blogs/align-with-magic/weekly-astro-forecast-november-22-to-29-2026-the-full-moon-that-changes-your-mind
-- Kalimath (citing Drik Panchang, Dehradun, IST): lists 2 and 3/12 as suitable wedding dates (Uttara Phalguni, then Hasta). Idea taken: highlight Uttara Phalguni as the best window for long commitments. https://kalimathastrology.com/vivah-muhurat-dec-2026-feb-2027/
-- Rediff Panchang (Tilhar, 30/11): confirmed Krishna Saptami and Ashlesha. https://astrology.rediff.com/panchang/tilhar/2026-11-30/en
-- These articles are general, not personal, and do not replace calculating the person's own chart.
+## Sources and notes from this week's research
+- Cafe Astrology (12/12/2026): confirmed Venus sextile Mars on the morning of 12/12, the Void of Course ending when the Moon enters Aquarius at 11:06 AM EST (matching my 16:05Z), Saturn direct on 10/12 and Neptune direct on 12/12. https://cafeastrology.com/events/december-12-2026/
+- Current Astrology (week of 14/12): confirmed the First Quarter in Pisces on 17/12, Sun trine Jupiter on 18/12, and Jupiter's retrograde station in Leo on 13/12. https://www.currentastrology.com/astrology/astrology-events-week-of-december-14-2026
+- Orbitastral (forecast 14-20/12): confirmed the station degrees (Jupiter 27 Leo, Saturn ~8 Aries, Neptune ~1.5 Aries) and slow Mars in Virgo ahead of its January station. An idea I adopted: let what recently started moving settle before adding new plans. https://orbitastral.com/en/weekly-horoscope/2026-12-14/
+- VedicTithi (December 2026 muhurta): the wedding muhurta season is closed from mid-December to mid-January while the Sun is in Sagittarius, so no wedding picks appear in these picks. https://vedictithi.com/blog/shubh-muhurat-in-december-2026-vivah-griha-pravesh-vehicle-and-property-purchase
+- Note: all these articles are general, not personal, and they do not replace calculating a person's own chart.
 
 ## Dasha notes
-Postponed to a separate file. No dashas in this file.
+Deferred to a separate file. No dashas in this file.
 
 ## Reminder
 These picks are general. Personal timing is calculated from the person's own chart (navamsa, karakas and dashas), with the chart owner's consent.
@@ -159,8 +125,8 @@ These picks are general. Personal timing is calculated from the person's own cha
 ## Bot data (JSON)
 ```json
 {
- "week_start_utc": "2026-11-26T20:00Z",
- "week_end_utc": "2026-12-03T20:00Z",
+ "week_start_utc": "2026-12-10T20:00Z",
+ "week_end_utc": "2026-12-17T20:00Z",
  "week_note": "Days are Dubai days (UTC+4)",
  "zodiac": {
   "signs": "tropical",
@@ -168,445 +134,434 @@ These picks are general. Personal timing is calculated from the person's own cha
  },
  "events": [
   {
-   "type": "moon_sign",
-   "start_utc": "2026-11-26T20:00Z",
-   "end_utc": "2026-11-28T11:21Z",
-   "sign": "Cancer"
+   "type": "aspect",
+   "start_utc": "2026-12-10T05:30Z",
+   "end_utc": "2026-12-14T08:10Z",
+   "planet_a": "Venus",
+   "planet_b": "Mars",
+   "angle": 60,
+   "exact_utc": "2026-12-12T09:14Z",
+   "tone": "very_favorable"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-10T11:35Z",
+   "end_utc": "2026-12-10T15:44Z",
+   "planet_a": "Moon",
+   "planet_b": "Mars",
+   "angle": 120,
+   "exact_utc": "2026-12-10T13:39Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-10T17:10Z",
+   "end_utc": "2026-12-10T21:14Z",
+   "planet_a": "Moon",
+   "planet_b": "Saturn",
+   "angle": 90,
+   "exact_utc": "2026-12-10T19:12Z",
+   "tone": "caution"
   },
   {
    "type": "nakshatra",
-   "start_utc": "2026-11-26T20:00Z",
-   "end_utc": "2026-11-27T09:39Z",
-   "name": "Ardra",
-   "tone": "avoid_new_starts",
+   "start_utc": "2026-12-10T18:28Z",
+   "end_utc": "2026-12-11T21:34Z",
+   "name": "Uttara Ashadha",
+   "tone": "very_favorable",
    "suits": [
-    "finishing loose ends",
-    "maintenance",
-    "facing problems"
+    "long-term commitments",
+    "foundations",
+    "contracts"
    ]
   },
   {
+   "type": "void_of_course",
+   "start_utc": "2026-12-10T19:12Z",
+   "end_utc": "2026-12-12T16:05Z",
+   "tone": "avoid_new_starts"
+  },
+  {
+   "type": "moon_sign",
+   "start_utc": "2026-12-10T20:00Z",
+   "end_utc": "2026-12-12T16:05Z",
+   "sign": "Capricorn"
+  },
+  {
    "type": "nakshatra",
-   "start_utc": "2026-11-27T09:39Z",
-   "end_utc": "2026-11-28T07:20Z",
-   "name": "Punarvasu",
+   "start_utc": "2026-12-10T20:00Z",
+   "end_utc": "2026-12-10T18:28Z",
+   "name": "Purva Ashadha",
+   "tone": "mixed",
+   "suits": [
+    "confrontation",
+    "clearing out the old",
+    "standing ground"
+   ]
+  },
+  {
+   "type": "tithi",
+   "start_utc": "2026-12-10T20:00Z",
+   "end_utc": "2026-12-11T05:53Z",
+   "name": "Shukla Chaturthi",
+   "nature": "rikta",
+   "tone": "avoid_new_starts"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-10T21:46Z",
+   "end_utc": "2026-12-12T05:04Z",
+   "planet_a": "Mercury",
+   "planet_b": "Saturn",
+   "angle": 120,
+   "exact_utc": "2026-12-11T13:25Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "tithi",
+   "start_utc": "2026-12-11T05:53Z",
+   "end_utc": "2026-12-12T08:36Z",
+   "name": "Shukla Panchami",
+   "nature": "purna",
+   "tone": "favorable"
+  },
+  {
+   "type": "nakshatra",
+   "start_utc": "2026-12-11T21:34Z",
+   "end_utc": "2026-12-13T00:42Z",
+   "name": "Shravana",
    "tone": "favorable",
    "suits": [
     "travel",
     "study",
-    "renewal",
-    "reconciliation"
+    "trade",
+    "listening",
+    "media"
    ]
   },
   {
    "type": "tithi",
-   "start_utc": "2026-11-27T04:19Z",
-   "end_utc": "2026-11-28T01:10Z",
-   "name": "Krishna Chaturthi",
-   "nature": "rikta",
-   "tone": "avoid_new_starts"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-26T22:08Z",
-   "end_utc": "2026-11-27T01:28Z",
-   "planet_a": "Moon",
-   "planet_b": "Saturn",
-   "angle": 90,
-   "exact_utc": "2026-11-26T23:48Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-27T12:41Z",
-   "end_utc": "2026-11-27T16:21Z",
-   "planet_a": "Moon",
-   "planet_b": "Mercury",
-   "angle": 120,
-   "exact_utc": "2026-11-27T14:31Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "nakshatra",
-   "start_utc": "2026-11-28T07:20Z",
-   "end_utc": "2026-11-29T05:30Z",
-   "name": "Pushya",
-   "tone": "very_favorable",
-   "suits": [
-    "starting work or a project",
-    "learning",
-    "health and healing",
-    "worship",
-    "careful purchases"
-   ]
-  },
-  {
-   "type": "tithi",
-   "start_utc": "2026-11-28T01:10Z",
-   "end_utc": "2026-11-28T22:28Z",
-   "name": "Krishna Panchami",
-   "nature": "purna",
-   "tone": "favorable"
-  },
-  {
-   "type": "void_of_course",
-   "start_utc": "2026-11-28T05:40Z",
-   "end_utc": "2026-11-28T11:21Z",
-   "tone": "avoid_new_starts"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-28T03:55Z",
-   "end_utc": "2026-11-28T07:25Z",
-   "planet_a": "Moon",
-   "planet_b": "Venus",
-   "angle": 90,
-   "exact_utc": "2026-11-28T05:40Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-28T12:26Z",
-   "end_utc": "2026-11-28T15:46Z",
-   "planet_a": "Moon",
-   "planet_b": "Neptune",
-   "angle": 120,
-   "exact_utc": "2026-11-28T14:06Z",
-   "tone": "neutral_creative"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-28T15:29Z",
-   "end_utc": "2026-11-28T18:49Z",
-   "planet_a": "Moon",
-   "planet_b": "Pluto",
-   "angle": 180,
-   "exact_utc": "2026-11-28T17:09Z",
-   "tone": "intense"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-28T15:34Z",
-   "end_utc": "2026-11-28T18:54Z",
-   "planet_a": "Moon",
-   "planet_b": "Uranus",
-   "angle": 60,
-   "exact_utc": "2026-11-28T17:14Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-26T01:05Z",
-   "end_utc": "2026-11-30T15:05Z",
-   "planet_a": "Venus",
-   "planet_b": "Jupiter",
-   "angle": 60,
-   "exact_utc": "2026-11-28T12:05Z",
-   "tone": "very_favorable"
-  },
-  {
-   "type": "moon_sign",
-   "start_utc": "2026-11-28T11:21Z",
-   "end_utc": "2026-11-30T14:13Z",
-   "sign": "Leo"
-  },
-  {
-   "type": "nakshatra",
-   "start_utc": "2026-11-29T05:30Z",
-   "end_utc": "2026-11-30T04:13Z",
-   "name": "Ashlesha",
-   "tone": "avoid_new_starts",
-   "suits": [
-    "strategic planning",
-    "careful negotiation",
-    "healing"
-   ]
-  },
-  {
-   "type": "tithi",
-   "start_utc": "2026-11-28T22:28Z",
-   "end_utc": "2026-11-29T20:17Z",
-   "name": "Krishna Shashthi",
+   "start_utc": "2026-12-12T08:36Z",
+   "end_utc": "2026-12-13T11:18Z",
+   "name": "Shukla Shashthi",
    "nature": "nanda",
    "tone": "neutral"
   },
   {
-   "type": "aspect",
-   "start_utc": "2026-11-28T20:38Z",
-   "end_utc": "2026-11-29T00:18Z",
-   "planet_a": "Sun",
-   "planet_b": "Moon",
-   "angle": 120,
-   "exact_utc": "2026-11-28T22:28Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-28T22:59Z",
-   "end_utc": "2026-11-29T02:29Z",
-   "planet_a": "Moon",
-   "planet_b": "Saturn",
-   "angle": 120,
-   "exact_utc": "2026-11-29T00:44Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "nakshatra",
-   "start_utc": "2026-11-30T04:13Z",
-   "end_utc": "2026-12-01T03:31Z",
-   "name": "Magha",
-   "tone": "mixed",
-   "suits": [
-    "leadership",
-    "official matters",
-    "honoring elders"
-   ]
-  },
-  {
-   "type": "tithi",
-   "start_utc": "2026-11-29T20:17Z",
-   "end_utc": "2026-11-30T18:42Z",
-   "name": "Krishna Saptami",
-   "nature": "bhadra",
-   "tone": "neutral"
-  },
-  {
-   "type": "void_of_course",
-   "start_utc": "2026-11-30T10:10Z",
-   "end_utc": "2026-11-30T14:13Z",
-   "tone": "avoid_new_starts"
-  },
-  {
    "type": "moon_sign",
-   "start_utc": "2026-11-30T14:13Z",
-   "end_utc": "2026-12-02T20:04Z",
-   "sign": "Virgo"
+   "start_utc": "2026-12-12T16:05Z",
+   "end_utc": "2026-12-15T04:35Z",
+   "sign": "Aquarius"
   },
   {
    "type": "aspect",
-   "start_utc": "2026-11-29T19:49Z",
-   "end_utc": "2026-11-29T23:39Z",
+   "start_utc": "2026-12-12T17:20Z",
+   "end_utc": "2026-12-12T21:24Z",
    "planet_a": "Moon",
-   "planet_b": "Mercury",
-   "angle": 90,
-   "exact_utc": "2026-11-29T21:44Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-29T06:06Z",
-   "end_utc": "2026-12-01T06:06Z",
-   "planet_a": "Sun",
-   "planet_b": "Saturn",
-   "angle": 120,
-   "exact_utc": "2026-11-30T06:06Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-30T06:50Z",
-   "end_utc": "2026-11-30T10:20Z",
-   "planet_a": "Moon",
-   "planet_b": "Jupiter",
-   "angle": 0,
-   "exact_utc": "2026-11-30T08:35Z",
-   "tone": "very_favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-11-30T08:20Z",
-   "end_utc": "2026-11-30T12:00Z",
-   "planet_a": "Moon",
-   "planet_b": "Venus",
+   "planet_b": "Neptune",
    "angle": 60,
-   "exact_utc": "2026-11-30T10:10Z",
+   "exact_utc": "2026-12-12T19:22Z",
+   "tone": "neutral_creative"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-12T20:07Z",
+   "end_utc": "2026-12-13T00:10Z",
+   "planet_a": "Moon",
+   "planet_b": "Uranus",
+   "angle": 120,
+   "exact_utc": "2026-12-12T22:08Z",
    "tone": "favorable"
   },
   {
    "type": "aspect",
-   "start_utc": "2026-11-30T15:35Z",
-   "end_utc": "2026-11-30T19:15Z",
+   "start_utc": "2026-12-12T21:50Z",
+   "end_utc": "2026-12-13T01:55Z",
    "planet_a": "Moon",
-   "planet_b": "Mars",
+   "planet_b": "Pluto",
    "angle": 0,
-   "exact_utc": "2026-11-30T17:25Z",
+   "exact_utc": "2026-12-12T23:53Z",
    "tone": "intense"
   },
   {
    "type": "nakshatra",
-   "start_utc": "2026-12-01T03:31Z",
-   "end_utc": "2026-12-02T03:25Z",
-   "name": "Purva Phalguni",
-   "tone": "mixed",
+   "start_utc": "2026-12-13T00:42Z",
+   "end_utc": "2026-12-14T03:42Z",
+   "name": "Dhanishta",
+   "tone": "favorable",
    "suits": [
-    "art",
-    "entertainment",
-    "beauty",
-    "social events"
+    "movement",
+    "trade",
+    "group work",
+    "music"
    ]
   },
   {
+   "type": "aspect",
+   "start_utc": "2026-12-13T02:55Z",
+   "end_utc": "2026-12-13T07:16Z",
+   "planet_a": "Moon",
+   "planet_b": "Venus",
+   "angle": 90,
+   "exact_utc": "2026-12-13T05:05Z",
+   "tone": "caution"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-13T06:11Z",
+   "end_utc": "2026-12-13T10:14Z",
+   "planet_a": "Moon",
+   "planet_b": "Saturn",
+   "angle": 60,
+   "exact_utc": "2026-12-13T08:13Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "top_pick",
+   "start_utc": "2026-12-13T07:16Z",
+   "end_utc": "2026-12-13T16:55Z",
+   "label": "Shravana + Moon sextile Saturn + Moon sextile Mercury"
+  },
+  {
    "type": "tithi",
-   "start_utc": "2026-11-30T18:42Z",
-   "end_utc": "2026-12-01T17:44Z",
-   "name": "Krishna Ashtami",
+   "start_utc": "2026-12-13T11:18Z",
+   "end_utc": "2026-12-14T13:46Z",
+   "name": "Shukla Saptami",
+   "nature": "bhadra",
+   "tone": "neutral"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-13T12:16Z",
+   "end_utc": "2026-12-13T16:55Z",
+   "planet_a": "Moon",
+   "planet_b": "Mercury",
+   "angle": 60,
+   "exact_utc": "2026-12-13T14:36Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "nakshatra",
+   "start_utc": "2026-12-14T03:42Z",
+   "end_utc": "2026-12-15T06:23Z",
+   "name": "Shatabhisha",
+   "tone": "favorable",
+   "suits": [
+    "healing",
+    "research",
+    "technology",
+    "quiet solitude"
+   ]
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-14T11:35Z",
+   "end_utc": "2026-12-14T15:57Z",
+   "planet_a": "Sun",
+   "planet_b": "Moon",
+   "angle": 60,
+   "exact_utc": "2026-12-14T13:46Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "tithi",
+   "start_utc": "2026-12-14T13:46Z",
+   "end_utc": "2026-12-15T15:49Z",
+   "name": "Shukla Ashtami",
    "nature": "jaya",
    "tone": "neutral"
   },
   {
+   "type": "aspect",
+   "start_utc": "2026-12-14T20:40Z",
+   "end_utc": "2026-12-15T00:39Z",
+   "planet_a": "Moon",
+   "planet_b": "Jupiter",
+   "angle": 180,
+   "exact_utc": "2026-12-14T22:39Z",
+   "tone": "caution"
+  },
+  {
+   "type": "void_of_course",
+   "start_utc": "2026-12-14T22:39Z",
+   "end_utc": "2026-12-15T04:35Z",
+   "tone": "avoid_new_starts"
+  },
+  {
+   "type": "moon_sign",
+   "start_utc": "2026-12-15T04:35Z",
+   "end_utc": "2026-12-17T14:34Z",
+   "sign": "Pisces"
+  },
+  {
+   "type": "nakshatra",
+   "start_utc": "2026-12-15T06:23Z",
+   "end_utc": "2026-12-16T08:32Z",
+   "name": "Purva Bhadrapada",
+   "tone": "mixed",
+   "suits": [
+    "clearing out",
+    "letting go of the old",
+    "confrontation"
+   ]
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-15T08:19Z",
+   "end_utc": "2026-12-15T12:16Z",
+   "planet_a": "Moon",
+   "planet_b": "Uranus",
+   "angle": 90,
+   "exact_utc": "2026-12-15T10:17Z",
+   "tone": "caution"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-15T15:48Z",
+   "end_utc": "2026-12-15T19:49Z",
+   "planet_a": "Moon",
+   "planet_b": "Mars",
+   "angle": 180,
+   "exact_utc": "2026-12-15T17:48Z",
+   "tone": "intense"
+  },
+  {
    "type": "tithi",
-   "start_utc": "2026-12-01T17:44Z",
-   "end_utc": "2026-12-02T17:23Z",
-   "name": "Krishna Navami",
+   "start_utc": "2026-12-15T15:49Z",
+   "end_utc": "2026-12-16T17:16Z",
+   "name": "Shukla Navami",
    "nature": "rikta",
    "tone": "avoid_new_starts"
   },
   {
    "type": "aspect",
-   "start_utc": "2026-11-30T18:32Z",
-   "end_utc": "2026-11-30T22:07Z",
+   "start_utc": "2026-12-15T19:26Z",
+   "end_utc": "2026-12-15T23:38Z",
    "planet_a": "Moon",
-   "planet_b": "Uranus",
-   "angle": 90,
-   "exact_utc": "2026-11-30T20:17Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-01T04:09Z",
-   "end_utc": "2026-12-01T08:09Z",
-   "planet_a": "Sun",
-   "planet_b": "Moon",
-   "angle": 90,
-   "exact_utc": "2026-12-01T06:09Z",
-   "tone": "review"
-  },
-  {
-   "type": "nakshatra",
-   "start_utc": "2026-12-02T03:25Z",
-   "end_utc": "2026-12-03T03:54Z",
-   "name": "Uttara Phalguni",
-   "tone": "very_favorable",
-   "suits": [
-    "long-term commitments",
-    "marriage and engagement",
-    "contracts",
-    "starting a job",
-    "partnerships"
-   ]
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-02T07:06Z",
-   "end_utc": "2026-12-02T11:16Z",
-   "planet_a": "Moon",
-   "planet_b": "Mercury",
-   "angle": 60,
-   "exact_utc": "2026-12-02T09:11Z",
+   "planet_b": "Venus",
+   "angle": 120,
+   "exact_utc": "2026-12-15T21:32Z",
    "tone": "favorable"
   },
   {
-   "type": "void_of_course",
-   "start_utc": "2026-12-02T09:11Z",
-   "end_utc": "2026-12-02T20:04Z",
-   "tone": "avoid_new_starts"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-02T06:28Z",
-   "end_utc": "2026-12-07T11:28Z",
-   "planet_a": "Mars",
-   "planet_b": "Uranus",
-   "angle": 90,
-   "exact_utc": "2026-12-04T19:28Z",
-   "tone": "caution"
-  },
-  {
    "type": "nakshatra",
-   "start_utc": "2026-12-03T03:54Z",
-   "end_utc": null,
-   "name": "Hasta",
-   "tone": "favorable",
+   "start_utc": "2026-12-16T08:32Z",
+   "end_utc": "2026-12-17T10:00Z",
+   "name": "Uttara Bhadrapada",
+   "tone": "very_favorable",
    "suits": [
-    "handwork",
-    "study",
-    "trade",
-    "practical tasks"
+    "long-term commitments",
+    "patience",
+    "foundations",
+    "spiritual matters"
    ]
   },
   {
+   "type": "aspect",
+   "start_utc": "2026-12-16T08:44Z",
+   "end_utc": "2026-12-16T13:09Z",
+   "planet_a": "Moon",
+   "planet_b": "Mercury",
+   "angle": 90,
+   "exact_utc": "2026-12-16T10:57Z",
+   "tone": "caution"
+  },
+  {
+   "type": "void_of_course",
+   "start_utc": "2026-12-16T10:57Z",
+   "end_utc": "2026-12-17T14:34Z",
+   "tone": "avoid_new_starts"
+  },
+  {
    "type": "tithi",
-   "start_utc": "2026-12-02T17:23Z",
-   "end_utc": "2026-12-03T17:34Z",
-   "name": "Krishna Dashami",
+   "start_utc": "2026-12-16T17:16Z",
+   "end_utc": "2026-12-17T17:56Z",
+   "name": "Shukla Dashami",
    "nature": "purna",
    "tone": "favorable"
   },
   {
    "type": "aspect",
-   "start_utc": "2026-12-02T21:11Z",
-   "end_utc": "2026-12-03T01:01Z",
-   "planet_a": "Moon",
-   "planet_b": "Neptune",
-   "angle": 180,
-   "exact_utc": "2026-12-02T23:06Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-03T00:23Z",
-   "end_utc": "2026-12-03T04:13Z",
-   "planet_a": "Moon",
-   "planet_b": "Uranus",
-   "angle": 120,
-   "exact_utc": "2026-12-03T02:18Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-03T00:48Z",
-   "end_utc": "2026-12-03T04:38Z",
-   "planet_a": "Moon",
-   "planet_b": "Pluto",
-   "angle": 120,
-   "exact_utc": "2026-12-03T02:43Z",
-   "tone": "favorable"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-03T08:57Z",
-   "end_utc": "2026-12-03T12:47Z",
-   "planet_a": "Moon",
-   "planet_b": "Saturn",
-   "angle": 180,
-   "exact_utc": "2026-12-03T10:52Z",
-   "tone": "caution"
-  },
-  {
-   "type": "aspect",
-   "start_utc": "2026-12-03T15:29Z",
-   "end_utc": "2026-12-03T19:39Z",
+   "start_utc": "2026-12-17T03:39Z",
+   "end_utc": "2026-12-17T07:45Z",
    "planet_a": "Sun",
    "planet_b": "Moon",
+   "angle": 90,
+   "exact_utc": "2026-12-17T05:42Z",
+   "tone": "action"
+  },
+  {
+   "type": "quarter",
+   "utc": "2026-12-17T05:42Z",
+   "name": "First Quarter",
+   "tone": "action"
+  },
+  {
+   "type": "nakshatra",
+   "start_utc": "2026-12-17T10:00Z",
+   "end_utc": null,
+   "name": "Uttara Bhadrapada",
+   "tone": "very_favorable",
+   "suits": [
+    "long-term commitments",
+    "patience",
+    "foundations",
+    "spiritual matters"
+   ]
+  },
+  {
+   "type": "moon_sign",
+   "start_utc": "2026-12-17T14:34Z",
+   "end_utc": null,
+   "sign": "Aries"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-17T15:43Z",
+   "end_utc": "2026-12-17T19:27Z",
+   "planet_a": "Moon",
+   "planet_b": "Neptune",
+   "angle": 0,
+   "exact_utc": "2026-12-17T17:35Z",
+   "tone": "caution"
+  },
+  {
+   "type": "aspect",
+   "start_utc": "2026-12-17T17:54Z",
+   "end_utc": "2026-12-17T21:36Z",
+   "planet_a": "Moon",
+   "planet_b": "Uranus",
    "angle": 60,
-   "exact_utc": "2026-12-03T17:34Z",
+   "exact_utc": "2026-12-17T19:46Z",
+   "tone": "favorable"
+  },
+  {
+   "type": "tithi",
+   "start_utc": "2026-12-17T17:56Z",
+   "end_utc": null,
+   "name": "Shukla Dashami",
+   "nature": "purna",
    "tone": "favorable"
   },
   {
    "type": "aspect",
-   "start_utc": "2026-12-03T14:03Z",
-   "end_utc": "2026-12-05T00:03Z",
-   "planet_a": "Mercury",
-   "planet_b": "Jupiter",
-   "angle": 90,
-   "exact_utc": "2026-12-04T07:03Z",
-   "tone": "caution"
+   "start_utc": "2026-12-17T20:04Z",
+   "end_utc": "2026-12-17T23:47Z",
+   "planet_a": "Moon",
+   "planet_b": "Pluto",
+   "angle": 60,
+   "exact_utc": "2026-12-17T21:56Z",
+   "tone": "favorable"
   },
   {
-   "type": "top_pick",
-   "start_utc": "2026-11-28T11:21Z",
-   "end_utc": "2026-11-29T05:30Z",
-   "label": "Pushya + Venus sextile Jupiter after Moon leaves void"
+   "type": "aspect",
+   "start_utc": "2026-12-17T22:10Z",
+   "end_utc": "2026-12-19T20:28Z",
+   "planet_a": "Sun",
+   "planet_b": "Jupiter",
+   "angle": 120,
+   "exact_utc": "2026-12-18T21:21Z",
+   "tone": "very_favorable"
   }
  ]
 }
