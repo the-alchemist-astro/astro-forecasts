@@ -1,569 +1,565 @@
-# Monthly Forecast (English): December 2026
+# Monthly Forecast (English): January 2027
 
-**Period:** December 1 to 31, 2026 (weekly sections)
+**Period:** January 1 to 31, 2027 (weekly sections)
 
-> This astrological reading shows possibilities and general energies, not certain events. Transits play a role, and your choices and free will are the foundation. For deeper understanding, a full reading with a qualified astrologer is better. No reading is promised to anyone.
+> This astrological forecast describes possibilities and the general atmosphere, not certain events. Transits are a background for reflection; your choices remain your own. This is not a personal birth chart reading, and no reading is offered.
 
-*Calculations: Western astrology (tropical zodiac), computed with the Swiss Ephemeris library. Dates are Dubai time (+04); exact dates for lunar phases and stations can shift by a few hours. Arabic version: monthly-forecast-december-2026.ar.md (same content and structure).*
-
+*Calculations: Western astrology, tropical zodiac, Swiss Ephemeris. Daily positions are sampled at noon Dubai time (UTC+04:00); event dates are from their exact local times. Houses are whole-sign, counted from each sign.*
 
 ## General atmosphere this month
 
-- The Sun is in Sagittarius until December 22, then enters Capricorn. Mercury enters Sagittarius on the 7th and Capricorn on the 26th. Venus enters Scorpio on the 5th and stays there.
-- Moon phases: last quarter on the 1st, New Moon in Sagittarius on the 9th, first quarter on the 17th, Full Moon in Cancer on the 24th, last quarter on the 30th.
-- Saturn turns direct around the 11th (Aries), Neptune turns direct around the 13th (Aries), and Jupiter turns retrograde around the 13th (Leo, about 27 degrees). Uranus is retrograde in Gemini and Pluto is in Aquarius.
-- Key angles: Mercury and Jupiter square and Mars and Uranus square (4th), Mercury opposite Uranus (8th), Mercury square Mars (9th), Venus sextile Mars (12th), Sun trine Jupiter (18th), Mercury trine Jupiter (23rd), Sun trine Mars (31st).
-
-> There are no personal predictions here without a birth chart. This is the general atmosphere for each sign, using houses counted from the sign itself (whole-sign houses).
+- Venus enters Sagittarius January 7, Mercury enters Aquarius January 13, and the Sun enters Aquarius January 20. Mars turns retrograde in Virgo January 10. Jupiter stays retrograde in Leo and Uranus in Gemini; Saturn and Neptune are direct in Aries and Pluto is direct in Aquarius.
+- The New Moon is in Capricorn January 8 at 00:24, first quarter in Aries January 16 at 00:35, Full Moon in Leo January 22 at 16:17, and last quarter in Scorpio January 29 at 14:55, all Dubai time.
+- Selected aspects: Mercury trine Mars and conjunct the Sun January 1; Venus square Jupiter January 3 and opposite Uranus January 9; Mercury trine Uranus January 14; Venus square Mars January 17; Sun trine Uranus January 22 and conjunct Pluto January 25; Mercury opposite Jupiter January 27; Venus trine Jupiter January 29.
 
 ## Aries
 
-**Month overview:** Aries leads with courage and speed, and December asks you to pair that fire with a plan, so energy goes where it counts. The Sun crosses your 9th house (learning and travel) until the 22nd, then your 10th house (career). Jupiter in your 5th house (romance and creativity) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 1st house (yourself), and Uranus in your 3rd house (communication).
+**Month overview:** January asks you to match the speed of your first move to the time you can actually give it. The Sun starts January in house 10 (career, goals and public role) and moves to house 11 (friends, community and plans) on the 20th. Mars turns retrograde in house 6 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 9th house (learning, travel and beliefs). The last quarter Moon in Virgo on the 1st touches your 6th house (work and health) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 10 on the 1st, a fitting prompt to write down what you want to finish this month. Write down one result you would like to show at the end of the month and how you will know it is ready.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 7th and then 8th house, warming partnerships first and then shared resources. A useful step: listen first in important conversations and name your needs kindly.
+**Emotional:** Venus shifts from house 8 to house 9 (learning, travel and beliefs) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 5th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 6th house puts your drive into work and health. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 10 and 6. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 9th house (learning and travel), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 1st house (yourself).
+**General:** The New Moon on the 8th falls in house 10 (career, goals and public role). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 6; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 8th house (shared resources), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: review debts, shared accounts and promises, and close what is unfinished.
+**Emotional:** Venus opposite Uranus on the 9th links houses 9 and 3. A change of plans does not have to become a judgment about how much someone cares. Put an hour in the calendar for a subject you want to learn before signing up for an entire course. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to yourself. Jupiter turns retrograde around the 13th in your 5th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 6 (work, routine and health), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 9th house keeps emails, meetings and plans about learning and travel active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 11 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 12th house (rest and privacy), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 9th and 5th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 1 (identity and initiative). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 11 on the 20th. Ask someone in your circle what they would need before they could join your plan.
 
-**Emotional:** Venus in your 8th house keeps feelings about shared resources deep and private. A useful step: protect quiet time, sleep well and avoid worrying about things not yet real.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about romance and creativity.
+**Financial:** Jupiter remains retrograde in house 5 (romance, leisure and creativity). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 6th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 10th house (career, goals and public standing). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 4th house (home). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 5, and the last quarter on the 29th falls in house 8 (shared money and trust). Look for one result worth keeping and one burden ready to drop. Give a creative project one hour without trying to make it presentable or profitable yet.
 
-**Emotional:** The Full Moon can bring feelings about home to a peak, so give them space instead of forcing a decision. A useful step: tidy one corner of the home and call one relative.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 10th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about romance and creativity.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 6th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 11 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 9th house and the Capricorn Sun on the 22nd to plan in your 10th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 10 at the New Moon and check what changed before adding a second one. Use house 11 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Taurus
 
-**Month overview:** Taurus builds slowly and surely, and December rewards steady habits, good food, and keeping your word more than quick moves. The Sun crosses your 8th house (shared resources) until the 22nd, then your 9th house (learning and travel). Jupiter in your 4th house (home) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 12th house (rest and privacy), and Uranus in your 2nd house (money).
+**Month overview:** A steady routine may give you more freedom than a dramatic new plan. The Sun starts January in house 9 (learning, travel and beliefs) and moves to house 10 (career, goals and public role) on the 20th. Mars turns retrograde in house 5 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 8th house (shared money, debts and deep matters). The last quarter Moon in Virgo on the 1st touches your 5th house (romance and creativity) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 9 on the 1st, a fitting prompt to write down what you want to finish this month. Put an hour in the calendar for a subject you want to learn before signing up for an entire course.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 6th and then 7th house, warming work and health first and then partnerships. A useful step: fix one small routine, such as sleep, water or a walk.
+**Emotional:** Venus shifts from house 7 to house 8 (shared money and trust) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 4th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 5th house puts your drive into romance and creativity. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 9 and 5. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 8th house (shared resources), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 12th house (rest and privacy).
+**General:** The New Moon on the 8th falls in house 9 (learning, travel and beliefs). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 5; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 7th house (partnerships), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: listen first in important conversations and name your needs kindly.
+**Emotional:** Venus opposite Uranus on the 9th links houses 8 and 2. A change of plans does not have to become a judgment about how much someone cares. Name the one shared commitment you would like to revisit and ask when you can talk about it. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to rest and privacy. Jupiter turns retrograde around the 13th in your 4th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 5 (romance, leisure and creativity), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 8th house keeps emails, meetings and plans about shared resources active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 10 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 11th house (friends and goals), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 8th and 4th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 12 (rest and time alone). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 10 on the 20th. Write down one result you would like to show at the end of the month and how you will know it is ready.
 
-**Emotional:** Venus in your 7th house keeps feelings about partnerships deep and private. A useful step: reach out to a friend and share your plan with someone supportive.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about home.
+**Financial:** Jupiter remains retrograde in house 4 (home and family). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 5th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 9th house (learning, travel and beliefs). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 3rd house (communication). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 4, and the last quarter on the 29th falls in house 7 (partnerships and agreements). Look for one result worth keeping and one burden ready to drop. Pick one corner at home that would make your morning easier if you put it in order.
 
-**Emotional:** The Full Moon can bring feelings about communication to a peak, so give them space instead of forcing a decision. A useful step: say the simple thing clearly and send the message you have been delaying.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 9th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about home.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 5th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 10 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 8th house and the Capricorn Sun on the 22nd to plan in your 9th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 9 at the New Moon and check what changed before adding a second one. Use house 10 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Gemini
 
-**Month overview:** Gemini lives on curiosity and conversation, and December gives plenty to talk about, as long as you finish what you start. The Sun crosses your 7th house (partnerships) until the 22nd, then your 8th house (shared resources). Jupiter in your 3rd house (communication) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 11th house (friends and goals), and Uranus in your 1st house (yourself).
+**Month overview:** You may have enough ideas already; the useful question is which one you want to develop. The Sun starts January in house 8 (shared money and trust) and moves to house 9 (learning, travel and beliefs) on the 20th. Mars turns retrograde in house 4 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 7th house (partners and close relationships). The last quarter Moon in Virgo on the 1st touches your 4th house (home) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 8 on the 1st, a fitting prompt to write down what you want to finish this month. Name the one shared commitment you would like to revisit and ask when you can talk about it.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 5th and then 6th house, warming romance and creativity first and then work and health. A useful step: give yourself an hour of pure enjoyment and a creative project that asks nothing back.
+**Emotional:** Venus shifts from house 6 to house 7 (partnerships and agreements) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 3rd house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 4th house puts your drive into home. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 8 and 4. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 7th house (partnerships), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 11th house (friends and goals).
+**General:** The New Moon on the 8th falls in house 8 (shared money and trust). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 4; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 6th house (work and health), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: fix one small routine, such as sleep, water or a walk.
+**Emotional:** Venus opposite Uranus on the 9th links houses 7 and 1. A change of plans does not have to become a judgment about how much someone cares. Put one agreement into words and ask the other person what they understood it to mean. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to friends and goals. Jupiter turns retrograde around the 13th in your 3rd house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 4 (home and family), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 7th house keeps emails, meetings and plans about partnerships active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 9 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 10th house (career), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 7th and 3rd houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 11 (friends, community and plans). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 9 on the 20th. Put an hour in the calendar for a subject you want to learn before signing up for an entire course.
 
-**Emotional:** Venus in your 6th house keeps feelings about work and health deep and private. A useful step: pick one career goal for the month and break it into steps.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about communication.
+**Financial:** Jupiter remains retrograde in house 3 (communication and short trips). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 4th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 8th house (shared money, debts and deep matters). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 2nd house (money). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 3, and the last quarter on the 29th falls in house 6 (work, routine and health). Look for one result worth keeping and one burden ready to drop. Make the question you have been avoiding the first line of a short message.
 
-**Emotional:** The Full Moon can bring feelings about money to a peak, so give them space instead of forcing a decision. A useful step: track every expense for a few days before deciding anything big.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 8th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about communication.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 4th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 9 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 7th house and the Capricorn Sun on the 22nd to plan in your 8th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 8 at the New Moon and check what changed before adding a second one. Use house 9 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Cancer
 
-**Month overview:** Cancer feels everything deeply, and December invites you to protect your energy while still showing care to the people you love. The Sun crosses your 6th house (work and health) until the 22nd, then your 7th house (partnerships). Jupiter in your 2nd house (money) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 10th house (career), and Uranus in your 12th house (rest and privacy).
+**Month overview:** Give your own plans a place in the calendar alongside the time you reserve for people you care about. The Sun starts January in house 7 (partnerships and agreements) and moves to house 8 (shared money and trust) on the 20th. Mars turns retrograde in house 3 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 6th house (daily work, health and routine). The last quarter Moon in Virgo on the 1st touches your 3rd house (communication) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 7 on the 1st, a fitting prompt to write down what you want to finish this month. Put one agreement into words and ask the other person what they understood it to mean.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 4th and then 5th house, warming home first and then romance and creativity. A useful step: tidy one corner of the home and call one relative.
+**Emotional:** Venus shifts from house 5 to house 6 (work, routine and health) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 2nd house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 3rd house puts your drive into communication. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 7 and 3. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 6th house (work and health), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 10th house (career).
+**General:** The New Moon on the 8th falls in house 7 (partnerships and agreements). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 3; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 5th house (romance and creativity), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: give yourself an hour of pure enjoyment and a creative project that asks nothing back.
+**Emotional:** Venus opposite Uranus on the 9th links houses 6 and 12. A change of plans does not have to become a judgment about how much someone cares. Choose one daily routine you can keep even on a busy day, and try it for a week. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to career. Jupiter turns retrograde around the 13th in your 2nd house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 3 (communication and short trips), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 6th house keeps emails, meetings and plans about work and health active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 8 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 9th house (learning and travel), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 6th and 2nd houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 10 (career, goals and public role). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 8 on the 20th. Name the one shared commitment you would like to revisit and ask when you can talk about it.
 
-**Emotional:** Venus in your 5th house keeps feelings about romance and creativity deep and private. A useful step: learn something new or plan a trip, even a small one.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about money.
+**Financial:** Jupiter remains retrograde in house 2 (personal money and resources). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 3rd house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 7th house (partners and close relationships). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 1st house (yourself). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 2, and the last quarter on the 29th falls in house 5 (romance, leisure and creativity). Look for one result worth keeping and one burden ready to drop. Choose one thing you already own that can solve the problem before you pay for another tool.
 
-**Emotional:** The Full Moon can bring feelings about yourself to a peak, so give them space instead of forcing a decision. A useful step: start from what you actually want, and let your image follow.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 7th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about money.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 3rd house supports disciplined work.
+**Career:** The Sun meets Pluto in house 8 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 6th house and the Capricorn Sun on the 22nd to plan in your 7th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 7 at the New Moon and check what changed before adding a second one. Use house 8 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Leo
 
-**Month overview:** Leo shines through generosity and pride, and December favors warm leadership over loud displays. The Sun crosses your 5th house (romance and creativity) until the 22nd, then your 6th house (work and health). Jupiter in your 1st house (yourself) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 9th house (learning and travel), and Uranus in your 11th house (friends and goals).
+**Month overview:** You can take up space without being responsible for everyone's mood. The Sun starts January in house 6 (work, routine and health) and moves to house 7 (partnerships and agreements) on the 20th. Mars turns retrograde in house 2 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 5th house (love, creativity and enjoyment). The last quarter Moon in Virgo on the 1st touches your 2nd house (money) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 6 on the 1st, a fitting prompt to write down what you want to finish this month. Choose one daily routine you can keep even on a busy day, and try it for a week.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 3rd and then 4th house, warming communication first and then home. A useful step: say the simple thing clearly and send the message you have been delaying.
+**Emotional:** Venus shifts from house 4 to house 5 (romance, leisure and creativity) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 1st house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 2nd house puts your drive into money. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 6 and 2. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 5th house (romance and creativity), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 9th house (learning and travel).
+**General:** The New Moon on the 8th falls in house 6 (work, routine and health). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 2; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 4th house (home), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: tidy one corner of the home and call one relative.
+**Emotional:** Venus opposite Uranus on the 9th links houses 5 and 11. A change of plans does not have to become a judgment about how much someone cares. Give a creative project one hour without trying to make it presentable or profitable yet. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to learning and travel. Jupiter turns retrograde around the 13th in your 1st house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 2 (personal money and resources), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 5th house keeps emails, meetings and plans about romance and creativity active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 7 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 8th house (shared resources), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 5th and 1st houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 9 (learning, travel and beliefs). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 7 on the 20th. Put one agreement into words and ask the other person what they understood it to mean.
 
-**Emotional:** Venus in your 4th house keeps feelings about home deep and private. A useful step: review debts, shared accounts and promises, and close what is unfinished.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about yourself.
+**Financial:** Jupiter remains retrograde in house 1 (identity and initiative). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 2nd house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 6th house (daily work, health and routine). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 12th house (rest and privacy). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 1, and the last quarter on the 29th falls in house 4 (home and family). Look for one result worth keeping and one burden ready to drop. Try a small version of something you want to put your name on before you promise the full version.
 
-**Emotional:** The Full Moon can bring feelings about rest and privacy to a peak, so give them space instead of forcing a decision. A useful step: protect quiet time, sleep well and avoid worrying about things not yet real.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 6th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about yourself.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 2nd house supports disciplined work.
+**Career:** The Sun meets Pluto in house 7 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 5th house and the Capricorn Sun on the 22nd to plan in your 6th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 6 at the New Moon and check what changed before adding a second one. Use house 7 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Virgo
 
-**Month overview:** Virgo notices what others miss, and December suits careful work, clean routines and kind self-talk instead of perfectionism. The Sun crosses your 4th house (home) until the 22nd, then your 5th house (romance and creativity). Jupiter in your 12th house (rest and privacy) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 8th house (shared resources), and Uranus in your 10th house (career).
+**Month overview:** With Mars turning retrograde in your sign, small practical adjustments may matter more than a change of direction. The Sun starts January in house 5 (romance, leisure and creativity) and moves to house 6 (work, routine and health) on the 20th. Mars turns retrograde in house 1 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 4th house (home, family and roots). The last quarter Moon in Virgo on the 1st touches your 1st house (yourself) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 5 on the 1st, a fitting prompt to write down what you want to finish this month. Give a creative project one hour without trying to make it presentable or profitable yet.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 2nd and then 3rd house, warming money first and then communication. A useful step: track every expense for a few days before deciding anything big.
+**Emotional:** Venus shifts from house 3 to house 4 (home and family) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 12th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 1st house puts your drive into yourself. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 5 and 1. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 4th house (home), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 8th house (shared resources).
+**General:** The New Moon on the 8th falls in house 5 (romance, leisure and creativity). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 1; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 3rd house (communication), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: say the simple thing clearly and send the message you have been delaying.
+**Emotional:** Venus opposite Uranus on the 9th links houses 4 and 10. A change of plans does not have to become a judgment about how much someone cares. Pick one corner at home that would make your morning easier if you put it in order. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to shared resources. Jupiter turns retrograde around the 13th in your 12th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 1 (identity and initiative), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 4th house keeps emails, meetings and plans about home active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 6 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 7th house (partnerships), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 4th and 12th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 8 (shared money and trust). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 6 on the 20th. Choose one daily routine you can keep even on a busy day, and try it for a week.
 
-**Emotional:** Venus in your 3rd house keeps feelings about communication deep and private. A useful step: listen first in important conversations and name your needs kindly.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about rest and privacy.
+**Financial:** Jupiter remains retrograde in house 12 (rest and time alone). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 1st house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 5th house (love, creativity and enjoyment). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 11th house (friends and goals). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 12, and the last quarter on the 29th falls in house 3 (communication and short trips). Look for one result worth keeping and one burden ready to drop. Leave a stretch of time unbooked, and decide in advance which messages can wait until afterward.
 
-**Emotional:** The Full Moon can bring feelings about friends and goals to a peak, so give them space instead of forcing a decision. A useful step: reach out to a friend and share your plan with someone supportive.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 5th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about rest and privacy.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 1st house supports disciplined work.
+**Career:** The Sun meets Pluto in house 6 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 4th house and the Capricorn Sun on the 22nd to plan in your 5th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 5 at the New Moon and check what changed before adding a second one. Use house 6 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Libra
 
-**Month overview:** Libra looks for balance and fairness, and December asks you to say what you actually want instead of only keeping the peace. The Sun crosses your 3rd house (communication) until the 22nd, then your 4th house (home). Jupiter in your 11th house (friends and goals) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 7th house (partnerships), and Uranus in your 9th house (learning and travel).
+**Month overview:** This month, a clear request may do more for a relationship than another compromise neither person wanted. The Sun starts January in house 4 (home and family) and moves to house 5 (romance, leisure and creativity) on the 20th. Mars turns retrograde in house 12 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 3rd house (communication, siblings and short trips). The last quarter Moon in Virgo on the 1st touches your 12th house (rest and privacy) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 4 on the 1st, a fitting prompt to write down what you want to finish this month. Pick one corner at home that would make your morning easier if you put it in order.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 1st and then 2nd house, warming yourself first and then money. A useful step: start from what you actually want, and let your image follow.
+**Emotional:** Venus shifts from house 2 to house 3 (communication and short trips) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 11th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 12th house puts your drive into rest and privacy. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 4 and 12. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 3rd house (communication), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 7th house (partnerships).
+**General:** The New Moon on the 8th falls in house 4 (home and family). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 12; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 2nd house (money), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: track every expense for a few days before deciding anything big.
+**Emotional:** Venus opposite Uranus on the 9th links houses 3 and 9. A change of plans does not have to become a judgment about how much someone cares. Make the question you have been avoiding the first line of a short message. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to partnerships. Jupiter turns retrograde around the 13th in your 11th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 12 (rest and time alone), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 3rd house keeps emails, meetings and plans about communication active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 5 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 6th house (work and health), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 3rd and 11th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 7 (partnerships and agreements). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 5 on the 20th. Give a creative project one hour without trying to make it presentable or profitable yet.
 
-**Emotional:** Venus in your 2nd house keeps feelings about money deep and private. A useful step: fix one small routine, such as sleep, water or a walk.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about friends and goals.
+**Financial:** Jupiter remains retrograde in house 11 (friends, community and plans). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 12th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 4th house (home, family and roots). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 10th house (career). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 11, and the last quarter on the 29th falls in house 2 (personal money and resources). Look for one result worth keeping and one burden ready to drop. Ask someone in your circle what they would need before they could join your plan.
 
-**Emotional:** The Full Moon can bring feelings about career to a peak, so give them space instead of forcing a decision. A useful step: pick one career goal for the month and break it into steps.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 4th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about friends and goals.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 12th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 5 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 3rd house and the Capricorn Sun on the 22nd to plan in your 4th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 4 at the New Moon and check what changed before adding a second one. Use house 5 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Scorpio
 
-**Month overview:** Scorpio runs deep and private, and December brings quiet strength, honest conversations and a chance to let go of old weight. The Sun crosses your 2nd house (money) until the 22nd, then your 3rd house (communication). Jupiter in your 10th house (career) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 6th house (work and health), and Uranus in your 8th house (shared resources).
+**Month overview:** You may notice something that is easier to work through in private than in a group conversation. The Sun starts January in house 3 (communication and short trips) and moves to house 4 (home and family) on the 20th. Mars turns retrograde in house 11 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 2nd house (money, income and what you value). The last quarter Moon in Virgo on the 1st touches your 11th house (friends and goals) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 3 on the 1st, a fitting prompt to write down what you want to finish this month. Make the question you have been avoiding the first line of a short message.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 12th and then 1st house, warming rest and privacy first and then yourself. A useful step: protect quiet time, sleep well and avoid worrying about things not yet real.
+**Emotional:** Venus shifts from house 1 to house 2 (personal money and resources) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 10th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 11th house puts your drive into friends and goals. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 3 and 11. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 2nd house (money), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 6th house (work and health).
+**General:** The New Moon on the 8th falls in house 3 (communication and short trips). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 11; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 1st house (yourself), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: start from what you actually want, and let your image follow.
+**Emotional:** Venus opposite Uranus on the 9th links houses 2 and 8. A change of plans does not have to become a judgment about how much someone cares. Choose one thing you already own that can solve the problem before you pay for another tool. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to work and health. Jupiter turns retrograde around the 13th in your 10th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 11 (friends, community and plans), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 2nd house keeps emails, meetings and plans about money active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 4 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 5th house (romance and creativity), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 2nd and 10th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 6 (work, routine and health). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 4 on the 20th. Pick one corner at home that would make your morning easier if you put it in order.
 
-**Emotional:** Venus in your 1st house keeps feelings about yourself deep and private. A useful step: give yourself an hour of pure enjoyment and a creative project that asks nothing back.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about career.
+**Financial:** Jupiter remains retrograde in house 10 (career, goals and public role). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 11th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 3rd house (communication, siblings and short trips). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 9th house (learning and travel). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 10, and the last quarter on the 29th falls in house 1 (identity and initiative). Look for one result worth keeping and one burden ready to drop. Write down one result you would like to show at the end of the month and how you will know it is ready.
 
-**Emotional:** The Full Moon can bring feelings about learning and travel to a peak, so give them space instead of forcing a decision. A useful step: learn something new or plan a trip, even a small one.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 3rd house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about career.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 11th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 4 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 2nd house and the Capricorn Sun on the 22nd to plan in your 3rd house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 3 at the New Moon and check what changed before adding a second one. Use house 4 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Sagittarius
 
-**Month overview:** Sagittarius loves freedom and big pictures, and December is your season, with the Sun in your own sign for most of the month. The Sun crosses your 1st house (yourself) until the 22nd, then your 2nd house (money). Jupiter in your 9th house (learning and travel) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 5th house (romance and creativity), and Uranus in your 7th house (partnerships).
+**Month overview:** Give an idea a place to land before turning it into another big promise for the year. The Sun starts January in house 2 (personal money and resources) and moves to house 3 (communication and short trips) on the 20th. Mars turns retrograde in house 10 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 1st house (you and your personal image). The last quarter Moon in Virgo on the 1st touches your 10th house (career) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 2 on the 1st, a fitting prompt to write down what you want to finish this month. Choose one thing you already own that can solve the problem before you pay for another tool.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 11th and then 12th house, warming friends and goals first and then rest and privacy. A useful step: reach out to a friend and share your plan with someone supportive.
+**Emotional:** Venus shifts from house 12 to house 1 (identity and initiative) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 9th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 10th house puts your drive into career. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 2 and 10. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 1st house (yourself), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 5th house (romance and creativity).
+**General:** The New Moon on the 8th falls in house 2 (personal money and resources). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 10; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 12th house (rest and privacy), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: protect quiet time, sleep well and avoid worrying about things not yet real.
+**Emotional:** Venus opposite Uranus on the 9th links houses 1 and 7. A change of plans does not have to become a judgment about how much someone cares. Try a small version of something you want to put your name on before you promise the full version. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to romance and creativity. Jupiter turns retrograde around the 13th in your 9th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 10 (career, goals and public role), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 1st house keeps emails, meetings and plans about yourself active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 3 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 4th house (home), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 1st and 9th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 5 (romance, leisure and creativity). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 3 on the 20th. Make the question you have been avoiding the first line of a short message.
 
-**Emotional:** Venus in your 12th house keeps feelings about rest and privacy deep and private. A useful step: tidy one corner of the home and call one relative.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about learning and travel.
+**Financial:** Jupiter remains retrograde in house 9 (learning, travel and beliefs). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 10th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 2nd house (money, income and what you value). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 8th house (shared resources). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 9, and the last quarter on the 29th falls in house 12 (rest and time alone). Look for one result worth keeping and one burden ready to drop. Put an hour in the calendar for a subject you want to learn before signing up for an entire course.
 
-**Emotional:** The Full Moon can bring feelings about shared resources to a peak, so give them space instead of forcing a decision. A useful step: review debts, shared accounts and promises, and close what is unfinished.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 2nd house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about learning and travel.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 10th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 3 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 1st house and the Capricorn Sun on the 22nd to plan in your 2nd house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 2 at the New Moon and check what changed before adding a second one. Use house 3 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Capricorn
 
-**Month overview:** Capricorn works for the long term, and December ends with the Sun entering your sign, a natural moment to reset goals. The Sun crosses your 12th house (rest and privacy) until the 22nd, then your 1st house (yourself). Jupiter in your 8th house (shared resources) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 4th house (home), and Uranus in your 6th house (work and health).
+**Month overview:** The New Moon in your sign offers a prompt to define progress on your terms rather than by someone else's timetable. The Sun starts January in house 1 (identity and initiative) and moves to house 2 (personal money and resources) on the 20th. Mars turns retrograde in house 9 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 12th house (rest, solitude and hidden matters). The last quarter Moon in Virgo on the 1st touches your 9th house (learning and travel) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 1 on the 1st, a fitting prompt to write down what you want to finish this month. Try a small version of something you want to put your name on before you promise the full version.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 10th and then 11th house, warming career first and then friends and goals. A useful step: pick one career goal for the month and break it into steps.
+**Emotional:** Venus shifts from house 11 to house 12 (rest and time alone) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 8th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 9th house puts your drive into learning and travel. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 1 and 9. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 12th house (rest and privacy), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 4th house (home).
+**General:** The New Moon on the 8th falls in house 1 (identity and initiative). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 9; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 11th house (friends and goals), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: reach out to a friend and share your plan with someone supportive.
+**Emotional:** Venus opposite Uranus on the 9th links houses 12 and 6. A change of plans does not have to become a judgment about how much someone cares. Leave a stretch of time unbooked, and decide in advance which messages can wait until afterward. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to home. Jupiter turns retrograde around the 13th in your 8th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 9 (learning, travel and beliefs), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 12th house keeps emails, meetings and plans about rest and privacy active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 2 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 3rd house (communication), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 12th and 8th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 4 (home and family). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 2 on the 20th. Choose one thing you already own that can solve the problem before you pay for another tool.
 
-**Emotional:** Venus in your 11th house keeps feelings about friends and goals deep and private. A useful step: say the simple thing clearly and send the message you have been delaying.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about shared resources.
+**Financial:** Jupiter remains retrograde in house 8 (shared money and trust). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 9th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 1st house (you and your personal image). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 7th house (partnerships). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 8, and the last quarter on the 29th falls in house 11 (friends, community and plans). Look for one result worth keeping and one burden ready to drop. Name the one shared commitment you would like to revisit and ask when you can talk about it.
 
-**Emotional:** The Full Moon can bring feelings about partnerships to a peak, so give them space instead of forcing a decision. A useful step: listen first in important conversations and name your needs kindly.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 1st house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about shared resources.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 9th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 2 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 12th house and the Capricorn Sun on the 22nd to plan in your 1st house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 1 at the New Moon and check what changed before adding a second one. Use house 2 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Aquarius
 
-**Month overview:** Aquarius thinks ahead of the crowd, and December asks you to bring your ideas down to earth and share them with people you trust. The Sun crosses your 11th house (friends and goals) until the 22nd, then your 12th house (rest and privacy). Jupiter in your 7th house (partnerships) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 3rd house (communication), and Uranus in your 5th house (romance and creativity).
+**Month overview:** As Mercury and then the Sun enter your sign, try explaining one new idea to the people who would use it. The Sun starts January in house 12 (rest and time alone) and moves to house 1 (identity and initiative) on the 20th. Mars turns retrograde in house 8 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 11th house (friends, groups and hopes). The last quarter Moon in Virgo on the 1st touches your 8th house (shared resources) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 12 on the 1st, a fitting prompt to write down what you want to finish this month. Leave a stretch of time unbooked, and decide in advance which messages can wait until afterward.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 9th and then 10th house, warming learning and travel first and then career. A useful step: learn something new or plan a trip, even a small one.
+**Emotional:** Venus shifts from house 10 to house 11 (friends, community and plans) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 7th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 8th house puts your drive into shared resources. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 12 and 8. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 11th house (friends and goals), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 3rd house (communication).
+**General:** The New Moon on the 8th falls in house 12 (rest and time alone). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 8; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 10th house (career), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: pick one career goal for the month and break it into steps.
+**Emotional:** Venus opposite Uranus on the 9th links houses 11 and 5. A change of plans does not have to become a judgment about how much someone cares. Ask someone in your circle what they would need before they could join your plan. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to communication. Jupiter turns retrograde around the 13th in your 7th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 8 (shared money and trust), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 11th house keeps emails, meetings and plans about friends and goals active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 1 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 2nd house (money), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 11th and 7th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 3 (communication and short trips). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 1 on the 20th. Try a small version of something you want to put your name on before you promise the full version.
 
-**Emotional:** Venus in your 10th house keeps feelings about career deep and private. A useful step: track every expense for a few days before deciding anything big.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about partnerships.
+**Financial:** Jupiter remains retrograde in house 7 (partnerships and agreements). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 8th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 12th house (rest, solitude and hidden matters). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 6th house (work and health). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 7, and the last quarter on the 29th falls in house 10 (career, goals and public role). Look for one result worth keeping and one burden ready to drop. Put one agreement into words and ask the other person what they understood it to mean.
 
-**Emotional:** The Full Moon can bring feelings about work and health to a peak, so give them space instead of forcing a decision. A useful step: fix one small routine, such as sleep, water or a walk.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 12th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about partnerships.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 8th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 1 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 11th house and the Capricorn Sun on the 22nd to plan in your 12th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 12 at the New Moon and check what changed before adding a second one. Use house 1 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
 
 ## Pisces
 
-**Month overview:** Pisces absorbs the mood of every room, and December is good for rest, creativity and clear boundaries with other people's stress. The Sun crosses your 10th house (career) until the 22nd, then your 11th house (friends and goals). Jupiter in your 6th house (work and health) turns retrograde around the 13th, so review before expanding. Saturn and Neptune sit in your 2nd house (money), and Uranus in your 4th house (home).
+**Month overview:** Being available to other people does not have to mean staying available all day. The Sun starts January in house 11 (friends, community and plans) and moves to house 12 (rest and time alone) on the 20th. Mars turns retrograde in house 7 on the 10th. If something slows down there, look for one part you can adjust before adding more effort.
 
-### Week 1 (December 1 to 7)
+### Week 1 (January 1 to 7)
 
-**General:** The Sun lights your 10th house (career, goals and public standing). The last quarter Moon in Virgo on the 1st touches your 7th house (partnerships) and favors finishing over starting. Around the 4th, Mercury squares Jupiter and Mars squares Uranus, so promises run big and impulses run fast.
+**General:** The Sun and Mercury meet in house 11 on the 1st, a fitting prompt to write down what you want to finish this month. Ask someone in your circle what they would need before they could join your plan.
 
-**Emotional:** Venus moves from Libra into Scorpio on the 5th, through your 8th and then 9th house, warming shared resources first and then learning and travel. A useful step: review debts, shared accounts and promises, and close what is unfinished.
+**Emotional:** Venus shifts from house 9 to house 10 (career, goals and public role) on the 7th. If you want different company, more space or a change of scene, ask for it plainly.
 
-**Financial:** Jupiter in your 6th house is generous, but Mercury's square on the 4th invites overpromising. Mars also squares Uranus, so avoid quick buying or selling.
+**Financial:** Venus and Jupiter square on the 3rd. If a purchase feels bigger than the problem it solves, list the full cost and what you would use it for. Decide which expense can wait, even if an offer makes it feel urgent.
 
-**Career:** Mars in your 7th house puts your drive into partnerships. Steady order beats rushing.
+**Career:** Mercury and Mars form a trine on the 1st, linking houses 11 and 7. Pick one task you can finish with what you already have.
 
-### Week 2 (December 8 to 14)
+### Week 2 (January 8 to 14)
 
-**General:** The New Moon in Sagittarius on the 9th lands in your 10th house (career), a good moment for one clear intention. Mercury opposes Uranus on the 8th and squares Mars on the 9th. Saturn turns direct around the 11th, steadying your 2nd house (money).
+**General:** The New Moon on the 8th falls in house 11 (friends, community and plans). Choose a goal small enough to check in a week. Mars turns retrograde on the 10th in house 7; give old work another look before taking on a replacement.
 
-**Emotional:** Venus in Scorpio, in your 9th house (learning and travel), brings depth and loyalty, and its sextile to Mars on the 12th supports a warm, practical gesture. A useful step: learn something new or plan a trip, even a small one.
+**Emotional:** Venus opposite Uranus on the 9th links houses 10 and 4. A change of plans does not have to become a judgment about how much someone cares. Write down one result you would like to show at the end of the month and how you will know it is ready. If you're upset, explain what changed for you before guessing at the reason.
 
-**Financial:** Saturn going direct supports realistic limits around money tied to money. Jupiter turns retrograde around the 13th in your 6th house, so hold off on big new commitments there and review what you have.
+**Financial:** With the Mars station in house 7 (partnerships and agreements), allow extra time for a cost you have not settled. Check an invoice against the original agreement and put recurring payments on one list.
 
-**Career:** Mercury in your 10th house keeps emails, meetings and plans about career active, but the square with Mars on the 9th calls for tact.
+**Career:** Mercury enters house 12 on the 13th and trines Uranus on the 14th. Show one idea to someone who can point out what is missing.
 
-### Week 3 (December 15 to 21)
+### Week 3 (January 15 to 21)
 
-**General:** The first quarter Moon on the 17th, in Pisces, touches your 1st house (yourself), where something started earlier asks for action. On the 18th the Sun trines Jupiter, linking your 10th and 6th houses and favoring optimism, learning and sharing.
+**General:** The first quarter on the 16th highlights house 2 (personal money and resources). Treat it as a checkpoint for what you began around the New Moon. The Sun enters house 12 on the 20th. Leave a stretch of time unbooked, and decide in advance which messages can wait until afterward.
 
-**Emotional:** Venus in your 9th house keeps feelings about learning and travel deep and private. A useful step: start from what you actually want, and let your image follow.
+**Emotional:** Venus squares Mars on the 17th. If plans or pace differ, name the mismatch without blaming anyone.
 
-**Financial:** The Sun and Jupiter trine on the 18th is among the better days of the month to plan income and negotiate calmly about work and health.
+**Financial:** Jupiter remains retrograde in house 6 (work, routine and health). Look at what was worth paying for last year and what you kept out of habit. Separate a one-time charge from a recurring one before comparing the options.
 
-**Career:** Mars still moves through your 7th house, so daily tasks and details come first.
+**Career:** Mercury sextiles Saturn on the 18th. Use a short note to spell out who owns the next decision and when it is due. If you need more time, say so while there is still room to adjust.
 
-### Week 4 (December 22 to 31)
+### Week 4 (January 22 to 31)
 
-**General:** The Sun enters Capricorn on the 22nd and lights your 11th house (friends, groups and hopes). Mercury trines Jupiter on the 23rd. The Full Moon in Cancer on the 24th falls in your 5th house (romance and creativity). Mercury enters Capricorn on the 26th, and the Sun trines Mars on the 31st.
+**General:** The Full Moon on the 22nd falls in house 6, and the last quarter on the 29th falls in house 9 (learning, travel and beliefs). Look for one result worth keeping and one burden ready to drop. Choose one daily routine you can keep even on a busy day, and try it for a week.
 
-**Emotional:** The Full Moon can bring feelings about romance and creativity to a peak, so give them space instead of forcing a decision. A useful step: give yourself an hour of pure enjoyment and a creative project that asks nothing back.
+**Emotional:** Around the Venus and Jupiter trine on the 29th, make an easy invitation rather than planning the whole evening for someone else. It is fine to ask for time together and still leave the details open.
 
-**Financial:** With the Sun and Mercury in your 11th house, planning for the new year becomes practical. The trine with Jupiter on the 23rd supports clear agreements about work and health.
+**Financial:** Mercury opposes Jupiter on the 27th. Check whether an attractive number includes what you actually need. Ask for the terms in writing and compare the total with your limit before spending.
 
-**Career:** The Sun's trine with Mars on the 31st gives energy for organizing goals, and Mars in your 7th house supports disciplined work.
+**Career:** The Sun meets Pluto in house 12 on the 25th. If a process needs changing, write down the bottleneck and test one fix.
 
-**Advice of the month:** use the New Moon on the 9th to set an intention in your 10th house and the Capricorn Sun on the 22nd to plan in your 11th house. Your choices belong to you; transits only describe the atmosphere.
+**Advice of the month:** Pick a practical goal for house 11 at the New Moon and check what changed before adding a second one. Use house 12 to decide what deserves your attention in February. Keep what works; the transit does not choose for you.
